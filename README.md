@@ -11,7 +11,7 @@ __DEPRECATED__
 
 ## BRM Installer
 
-**_Copyright © Charlie Howard 2016-2022 All rights reserved_**
+**_Copyright © Charlie Howard 2016-2026 All rights reserved_**
 
 To the run the install download and run the applicable exe for your operating systems architecture.
 
