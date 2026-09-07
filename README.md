@@ -7,7 +7,7 @@
 
 __DEPRECATED__
 
-[CRC Installer PowerShell has been replaced by PlutoPoint Installer](https://github.com/ProfessorShroom/PlutoPoint-Installer)
+[BRM Installer has been replaced by PlutoPoint Installer](https://github.com/ProfessorShroom/PlutoPoint-Installer)
 
 ## BRM Installer
 
