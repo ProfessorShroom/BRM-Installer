@@ -1,3 +1,4 @@
+@REM Copyright © Charlie Howard 2016-2026 All rights reserved
 @ECHO Cleaning up ...
 DEL "C:\Windows\BRM Computers\SetTaskbar.vbs"
 DEL "C:\Windows\BRM Computers\PinTo10.exe"
